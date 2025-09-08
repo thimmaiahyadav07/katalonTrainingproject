@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>this is the demo test</description>
+   <name>Test1_RecordMode</name>
+   <tag>@smoke,@sanity</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>52914f28-5c43-412d-9a6c-ec22dd8a72f3</testCaseGuid>
+</TestCaseEntity>
